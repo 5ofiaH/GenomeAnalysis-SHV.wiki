@@ -1,5 +1,5 @@
 # **Genome Analysis Project : The draft genome of tropical fruit durian (Durio zibethinus)**
-## Sofía Hernández
+Sofía Hernández
 
 
 --- 
