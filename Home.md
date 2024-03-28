@@ -43,7 +43,7 @@ For the data management of my project, I will create 4 folders metadata {folder_
 | 2024-03-25 | 2 hours    | Started writing the project plan |
 | 2024-03-27 | 2 hours    | Started writing the README file |
 2024-03-27 | 3 hours    | Continued writing the project plan |
-| 2024-03-28 |  hours    | -               |
+| 2024-03-28 |  30 min    | I added the data managment               |
 | 2024-03-29 |  hours    | -  |
 | 2024-03-30 |  hours    | -                     |
 | ...        | ...        | ...                        |
