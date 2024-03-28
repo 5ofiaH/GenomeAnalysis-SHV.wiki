@@ -29,8 +29,8 @@ The aim of the project is to re-analyze and re-evaluate the biological conclusio
   6. Differential expression analyses
 
 
-## Data Managment: 
-
+## Data Management: 
+For the data management of my project, I will create 4 folders metadata {folder_info}, code, raw data {illumina_data, pacbio_data, transcriptome (trimmed and untrimmed)}. I will make chances as I go. 
 
 ## Time Frame (Time Plan)
 
