@@ -29,11 +29,8 @@ The aim of the project is to re-analyze and re-evaluate the biological conclusio
   6. Differential expression analyses
 
 
-## Type of data: 
-| Data              | SRA Identifier | Tissue | Stage | Tool  |
-|-------------------|----------------|--------|-------|-------|
-| Durio zibethinus Musang King | [SRA Identifier] | [Tissue type] | [Stage] | [Sequencing tool] |
-| ... | ... | ... | ... | ... |
+## Data Managment: 
+
 
 ## Time Frame (Time Plan)
 
