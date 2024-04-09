@@ -18,8 +18,7 @@ The aim of the project is to re-analyze and re-evaluate the biological conclusio
 ## Project details
 
 ### Main Analyses/Software Pipeline
-
-![workflow](https://github.com/5ofiaH/GenomeAnalysis-SHV/assets/127136998/6f8cf7cd-5fc6-41ba-8d93-44a6e9d673ec)
+![workflow (1)](https://github.com/5ofiaH/GenomeAnalysis-SHV/assets/127136998/d98d2d64-0816-401a-878e-f0a70f768f36)
 
   1. Reads preprocessing: trimming + quality check (before and after)
   2. Genome assembly of PacBio reads
@@ -44,7 +43,7 @@ For the data management of my project, I will create 4 folders metadata {folder_
 | 2024-03-27 | 2 hours    | Started writing the README file |
 2024-03-27 | 3 hours    | Continued writing the project plan |
 | 2024-03-28 |  30 min    | I added the data managment               |
-| 2024-03-29 |  hours    | -  |
+| 2024-04-09 |  5 hours    | Started the Read Quality Control |
 | 2024-03-30 |  hours    | -                     |
 | ...        | ...        | ...                        |
 
