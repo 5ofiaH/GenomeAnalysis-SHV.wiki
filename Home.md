@@ -44,7 +44,7 @@ For the data management of my project, I will create 4 folders metadata {folder_
 2024-03-27 | 3 hours    | Continued writing the project plan |
 | 2024-03-28 |  30 min    | I added the data managment               |
 | 2024-04-09 |  5 hours    | Started the Read Quality Control |
-| 2024-04-12 |  hours    | I ran Flye                     |
+| 2024-04-12 |  hours    | I ran Flye, Trimmomatic                   |
 | ...        | ...        | ...                        |
 
 
